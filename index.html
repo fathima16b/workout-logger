@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workout Logger</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Workout Logger</h1>
+  <p class="sub">Log what you did today. Keep the streak going.</p>
+
+  <section class="add">
+    <input id="exercise" placeholder="Exercise (e.g. Push-ups)">
+    <div class="row">
+      <input id="reps" type="number" min="0" placeholder="Reps">
+      <input id="minutes" type="number" min="0" placeholder="Minutes">
+    </div>
+    <button id="addBtn">Add workout</button>
+  </section>
+
+  <section>
+    <h2>History</h2>
+    <ul id="list"></ul>
+    <p id="empty">No workouts yet. Add your first one above.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
