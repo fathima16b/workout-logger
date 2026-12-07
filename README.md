@@ -1,5 +1,4 @@
-# Workout Logger
-
+# Workout Logger - Progress App
 A simple web app to record workouts, exercises, reps and duration, and track progress.
 
 **Team 5 - Work Hive**
