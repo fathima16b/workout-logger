@@ -1,4 +1,4 @@
-# Workout Logger
+# Workout Logger - Fitness Tracker.
 
 A simple web app to record workouts, exercises, reps and duration, and track progress.
 
