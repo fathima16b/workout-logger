@@ -34,3 +34,8 @@ document.getElementById("addBtn").onclick = () => {
 };
 
 render();
+function showStats() {
+  const total = workouts.reduce((s, w) => s + w.minutes, 0);
+  document.title = workouts.length + " workouts, " + total + " min";
+}
+showStats();
